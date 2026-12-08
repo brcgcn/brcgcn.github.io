@@ -98,7 +98,7 @@
     line-height: 1;
     letter-spacing: -.025em;
   }
-  .intro { grid-column: 2; }
+  .intro { grid-column: 1 / -1; max-width: 46rem; }
   .lede {
     margin: 0 0 2rem;
     font-family: var(--serif);
@@ -106,6 +106,7 @@
     font-weight: 300;
     line-height: 1.5;
     color: var(--ink-soft);
+    text-align: justify;
   }
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; }
   .btn {
@@ -146,17 +147,17 @@
   }
   .when span { display: block; }
   .what h3 { margin: 0; font-size: 1.0625rem; font-weight: 500; line-height: 1.4; }
-  .where { margin: .2rem 0 0; color: var(--ink-2); }
-  .source { margin: .45rem 0 0; color: var(--ink-2); font-size: .9375rem; line-height: 1.55; }
+  .where { margin: .2rem 0 0; color: var(--ink-2); text-align: justify; }
+  .source { margin: .45rem 0 0; color: var(--ink-2); font-size: .9375rem; line-height: 1.55; text-align: justify; }
   .nowrap { white-space: nowrap; }
   .what ul { margin: .7rem 0 0; padding-left: 1.1rem; }
-  .what li { margin-top: .4rem; color: var(--ink-soft); }
+  .what li { margin-top: .4rem; color: var(--ink-soft); text-align: justify; }
   .what li::marker { color: var(--ink-2); }
   .doi { margin: .4rem 0 0; font-size: .9375rem; overflow-wrap: anywhere; }
   .skills { margin: 0; display: grid; gap: 1.25rem; }
   .skills div { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); column-gap: 1.5rem; }
   .skills dt { color: var(--ink-2); font-size: .9375rem; line-height: 1.5; padding-top: .12em; }
-  .skills dd { margin: 0; color: var(--ink-soft); }
+  .skills dd { margin: 0; color: var(--ink-soft); text-align: justify; }
 
   .foot { padding: 2rem 0 3.5rem; color: var(--ink-2); font-size: .875rem; }
   .foot p { grid-column: 2; margin: 0; }
@@ -191,7 +192,6 @@
     <h1 class="name">Burcu Gocen</h1>
     <div class="intro">
       <p class="lede">Computational designer and researcher with an interdisciplinary background in architecture, robotics, and additive manufacturing. My research explores the relationship between material behavior, computational intelligence, and robotic fabrication, with an emphasis on developing autonomous and adaptive manufacturing processes for the built environment. My academic and professional experience across Turkey, Germany, and the United States bridges experimental research and architectural practice.</p>
-      <p class="source"><strong>Research interests —</strong> Material behavior and intelligence, autonomous and adaptive robotic fabrication, machine learning and computer vision for manufacturing, sensor-based feedback systems, and construction-scale robotic fabrication.</p>
       <div class="actions">
         <a class="btn" href="Burcu-Gocen-CV.pdf" aria-label="Resume (PDF)">RESUME</a>
         <a href="mailto:burcugoecen@gmail.com">burcugoecen@gmail.com</a>
@@ -211,7 +211,6 @@
             <p class="where">HKS // LINE, Dallas, TX</p>
             <ul>
               <li>Developed parametric design workflows and automated geometric studies for the Washington Commanders Stadium canopy, supporting design exploration, geometric rationalization, and interdisciplinary coordination.</li>
-              <li><em>Resonant Portals:</em> contributed to computational design and acoustic performance studies for a research installation at The Cube, Virginia Tech, integrating geometric development and acoustic simulation.</li>
             </ul>
           </div>
         </article>
@@ -355,13 +354,6 @@
         <article class="entry">
           <p class="when">2026</p>
           <div class="what">
-            <h3>Resonant Portals</h3>
-            <p class="where">Research installation, The Cube, Virginia Tech</p>
-          </div>
-        </article>
-        <article class="entry">
-          <p class="when">2026</p>
-          <div class="what">
             <h3>ACADIA Industry Night</h3>
             <p class="where">Presented on behalf of HKS LINE, Detroit, MI</p>
           </div>
@@ -438,7 +430,7 @@
           <p class="when">2026</p>
           <div class="what">
             <h3>HKS Southeast Design Fellowship</h3>
-            <p class="where">Third Place, Orlando, FL</p>
+            <p class="where">Orlando, FL</p>
           </div>
         </article>
         <article class="entry">
